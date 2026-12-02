@@ -1,4 +1,5 @@
-﻿Student student1 = new Student("Козак", "Ніна", "Іванівна");
+﻿Console.OutputEncoding = System.Text.Encoding.UTF8;
+Student student1 = new Student("Козак", "Ніна", "Іванівна");
 
 Student student2 = new Student(
     "Мельниченко",
